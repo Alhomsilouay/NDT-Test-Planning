@@ -1,0 +1,6 @@
+{
+  "name": "NDT Inspector",
+  "description": "منظومة الفحص اللاإتلافي المتكاملة للحامات (VT, PT, MT, UT, RT) وتقييم العيوب وإصدار تقارير PDF وفق API 1104 و ASME و AWS D1.1",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

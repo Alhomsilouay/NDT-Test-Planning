@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Blueprint Shield Ring -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M54,23 L79,32 L79,54 C79,69 68,80 54,85 C40,80 29,69 29,54 L29,32 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,27.5 L74.5,35 L74.5,53.5 C74.5,65.5 65.5,75 54,79.5 C42.5,75 33.5,65.5 33.5,53.5 L33.5,35 Z" />
+    <!-- Weld V-Groove Cross Section -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M37,48 L47,48 L51,63 L37,63 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M61,48 L71,48 L71,63 L57,63 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M47,48 Q54,43 61,48 L57,63 L51,63 Z" />
+    <!-- Ultrasonic / Inspection Pulse Signal -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,56 L44,56 L48,40 L54,68 L59,46 L63,56 L72,56"
+        android:strokeWidth="3.2"
+        android:strokeColor="#F59E0B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Top Inspection Beam Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,35 Q54,30 63,35"
+        android:strokeWidth="2.4"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round" />
+</vector>
